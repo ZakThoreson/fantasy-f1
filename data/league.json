@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-11-29T14:42:56.108Z",
+  "fetchedAt": "2026-11-29T23:28:21.327Z",
   "leagueId": "4358307",
   "leagueName": "The Paddock Club '26",
   "entrantsCount": 14,
-  "maxPoints": 5229,
-  "minPoints": 2764,
+  "maxPoints": 5415,
+  "minPoints": 2865,
   "entrants": [
     {
       "userId": "201738224",
       "rank": 1,
-      "score": 5229,
+      "score": 5415,
       "teamName": "Sim Class Hero",
       "firstName": "Taylan",
       "trend": 0,
-      "teamValue": 132.8
+      "teamValue": 133.2
     },
     {
       "userId": "78775061",
       "rank": 2,
-      "score": 5153,
+      "score": 5269,
       "teamName": "Forza Cavallino Rampante",
       "firstName": "Zachary",
       "trend": 0,
@@ -27,110 +27,110 @@
     {
       "userId": "203033531",
       "rank": 3,
-      "score": 4834,
+      "score": 4924,
       "teamName": "SheIsAStellarRide",
       "firstName": "Stephen",
       "trend": 0,
-      "teamValue": 125.4
+      "teamValue": 135.9
     },
     {
       "userId": "202303355",
       "rank": 4,
-      "score": 4632,
+      "score": 4803,
       "teamName": "Booger McFartPants",
       "firstName": "Robert",
       "trend": 0,
-      "teamValue": 116.9
+      "teamValue": 117.7
     },
     {
       "userId": "188775059",
       "rank": 5,
-      "score": 4629,
+      "score": 4802,
       "teamName": "Schraff's super team 1",
       "firstName": "Stephen",
       "trend": 0,
-      "teamValue": 116.9
+      "teamValue": 117.7
     },
     {
       "userId": "217723884",
       "rank": 6,
-      "score": 4559,
+      "score": 4685,
       "teamName": "sip&send it",
       "firstName": "Catherine",
       "trend": 0,
-      "teamValue": 122.4
+      "teamValue": 125.2
     },
     {
       "userId": "182551911",
       "rank": 7,
-      "score": 4497,
+      "score": 4664,
       "teamName": "Ferrari Team Strategy",
       "firstName": "Mitchell",
       "trend": 0,
-      "teamValue": 114.3
+      "teamValue": 115.5
     },
     {
       "userId": "154970788",
       "rank": 8,
-      "score": 4366,
+      "score": 4492,
       "teamName": "Formula 1Fish",
       "firstName": "Austin",
       "trend": 0,
-      "teamValue": 123.2
+      "teamValue": 125.6
     },
     {
       "userId": "202798179",
       "rank": 9,
-      "score": 3873,
+      "score": 4023,
       "teamName": "Formula 61 Racing",
       "firstName": "Eric",
       "trend": 0,
-      "teamValue": 114.5
+      "teamValue": 114
     },
     {
       "userId": "179358368",
       "rank": 10,
-      "score": 3635,
+      "score": 3743,
       "teamName": "McLauren Racing Team II",
       "firstName": "Lauren",
       "trend": 0,
-      "teamValue": 116.3
-    },
-    {
-      "userId": "202806462",
-      "rank": 11,
-      "score": 3482,
-      "teamName": "[Ferrari Tea Break]",
-      "firstName": "Justine",
-      "trend": 0,
-      "teamValue": 118.7
+      "teamValue": 116.6
     },
     {
       "userId": "217725028",
-      "rank": 12,
-      "score": 3464,
+      "rank": 11,
+      "score": 3585,
       "teamName": "Zoom Zoom Zoom Season 2",
       "firstName": "Michelle",
-      "trend": 0,
-      "teamValue": 112.1
+      "trend": 1,
+      "teamValue": 113.8
+    },
+    {
+      "userId": "202806462",
+      "rank": 12,
+      "score": 3560,
+      "teamName": "[Ferrari Tea Break]",
+      "firstName": "Justine",
+      "trend": -1,
+      "teamValue": 120.2
     },
     {
       "userId": "64892595",
       "rank": 13,
-      "score": 3246,
+      "score": 3309,
       "teamName": "CaddyShuck",
       "firstName": "William",
       "trend": 0,
-      "teamValue": 100.4
+      "teamValue": 101.6
     },
     {
       "userId": "181271801",
       "rank": 14,
-      "score": 2764,
+      "score": 2865,
       "teamName": "Fireworks in Bahrain",
       "firstName": "Elliott",
       "trend": 0,
-      "teamValue": 110.8
+      "teamValue": 112
     }
   ]
 }
