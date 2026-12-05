@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T14:51:47.182Z",
+  "fetchedAt": "2026-12-05T23:35:31.408Z",
   "leagueId": "4358307",
   "rounds": [
     {
@@ -1341,6 +1341,67 @@
         {
           "userId": "64892595",
           "points": 91
+        }
+      ]
+    },
+    {
+      "round": 23,
+      "entrants": [
+        {
+          "userId": "203033531",
+          "points": 88
+        },
+        {
+          "userId": "201738224",
+          "points": 79
+        },
+        {
+          "userId": "188775059",
+          "points": 65
+        },
+        {
+          "userId": "202303355",
+          "points": 65
+        },
+        {
+          "userId": "182551911",
+          "points": 65
+        },
+        {
+          "userId": "202798179",
+          "points": 59
+        },
+        {
+          "userId": "154970788",
+          "points": 54
+        },
+        {
+          "userId": "217723884",
+          "points": 54
+        },
+        {
+          "userId": "78775061",
+          "points": 54
+        },
+        {
+          "userId": "202806462",
+          "points": 52
+        },
+        {
+          "userId": "217725028",
+          "points": 51
+        },
+        {
+          "userId": "179358368",
+          "points": 35
+        },
+        {
+          "userId": "181271801",
+          "points": 30
+        },
+        {
+          "userId": "64892595",
+          "points": 26
         }
       ]
     }
